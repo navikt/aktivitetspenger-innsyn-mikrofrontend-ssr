@@ -36,7 +36,7 @@
         "@types/node": "26.6.6",
         "@types/react": "19.3.0",
         "@types/react-dom": "19.3.0",
-        "hono": "4.13.20",
+        "hono": "5.0.0",
         "husky": "9.1.7",
         "lint-staged": "17.6.2",
         "postcss": "8.5.33",

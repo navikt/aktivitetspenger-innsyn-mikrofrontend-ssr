@@ -1343,7 +1343,7 @@ __metadata:
     "@types/react": "npm:19.3.0"
     "@types/react-dom": "npm:19.3.0"
     astro: "npm:7.4.13"
-    hono: "npm:4.13.20"
+    hono: "npm:5.0.0"
     html-react-parser: "npm:6.1.10"
     husky: "npm:9.1.7"
     lint-staged: "npm:17.6.2"
@@ -3405,10 +3405,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"hono@npm:4.13.20":
-  version: 4.13.20
-  resolution: "hono@npm:4.13.20"
-  checksum: 10/677995e3c58d7bb44cb0ce008083a622d3e5eb8c5a48258eff5d5b2a9c5fcce7ca26b796557e4ac14e3fa78907b3bcd6aaea9eee85ee1ea56e2f8f295697ec1a
+"hono@npm:5.0.0":
+  version: 5.0.0
+  resolution: "hono@npm:5.0.0"
+  checksum: 10/2cd04b25748acdff311dcce2c4415e8f8117336808648bae39d8cfa14917fbe8e5cd1e1e545b29588a80b9f6c292b412a7d1ee7db1cc6c91c2863cb27052205a
   languageName: node
   linkType: hard
 
