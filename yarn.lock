@@ -1342,6 +1342,7 @@ __metadata:
     "@astrojs/check": "npm:0.9.12"
     "@astrojs/node": "npm:11.2.0"
     "@astrojs/react": "npm:7.1.10"
+    "@emnapi/runtime": "npm:1.11.3"
     "@hono/node-server": "npm:2.1.11"
     "@navikt/aksel-icons": "npm:8.24.0"
     "@navikt/ds-css": "npm:8.24.0"

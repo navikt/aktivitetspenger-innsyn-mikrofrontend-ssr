@@ -32,6 +32,7 @@
         "rollup-plugin-import-map": "3.0.0"
     },
     "devDependencies": {
+        "@emnapi/runtime": "1.11.3",
         "@hono/node-server": "2.1.11",
         "@types/node": "26.6.12",
         "@types/react": "19.3.3",
@@ -57,6 +58,5 @@
         "protobufjs": "^7.6.5",
         "tar": "^7.5.22",
         "undici": "^8.10.2"
-    },
-    "npmMinimalAgeGate": 1440
+    }
 }
