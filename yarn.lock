@@ -1363,7 +1363,7 @@ __metadata:
     lint-staged: "npm:17.7.0"
     pino: "npm:10.4.0"
     postcss: "npm:8.5.34"
-    postcss-prefix-selector: "npm:2.2.1"
+    postcss-prefix-selector: "npm:2.3.0"
     prettier: "npm:3.10.2"
     prettier-plugin-astro: "npm:1.1.2"
     react: "npm:19.3.1"
@@ -4079,12 +4079,12 @@ __metadata:
   languageName: node
   linkType: hard
 
-"postcss-prefix-selector@npm:2.2.1":
-  version: 2.2.1
-  resolution: "postcss-prefix-selector@npm:2.2.1"
+"postcss-prefix-selector@npm:2.3.0":
+  version: 2.3.0
+  resolution: "postcss-prefix-selector@npm:2.3.0"
   peerDependencies:
     postcss: ^8.0.0
-  checksum: 10/b3b0dc3b31110c2e21072b4a65922477450e10432408178cafd3932d9cbeaca3b29ed854efcb074919bd398eec56a37bc718102f518c8f8d14e580b502a59032
+  checksum: 10/ef19aba7f0739873b598b1b71b35eb62f7ab64604ac0b7981387a9696a5dfff1f54880291c1776663b6cb6908032d654b66e315cf2484ac4affb3e1670a0e153
   languageName: node
   linkType: hard
 
