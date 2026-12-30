@@ -54,9 +54,11 @@
     },
     "resolutions": {
         "@grpc/grpc-js": "^1.14.4",
-        "fast-uri": "^3.1.8",
+        "css-what": "^8.1.0",
+        "domutils": "^4.1.0",
+        "fast-uri": "^3.1.9",
         "protobufjs": "^7.6.5",
-        "tar": "^7.5.22",
+        "tar": "^8.2.1",
         "undici": "^8.10.2"
     }
 }
